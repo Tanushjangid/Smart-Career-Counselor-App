@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/dashboard_bg">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:background="@android:color/transparent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingLeft="25dp"
+            android:paddingRight="25dp"
+            android:paddingBottom="40dp">
+
+            <TextView
+                android:id="@+id/title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Skill Assessment"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:gravity="center"
+                android:layout_marginTop="80dp"
+                android:layout_marginBottom="30dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Rate Your Skills:"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#000000"
+                android:gravity="center"
+                android:layout_marginBottom="40dp"/>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Coding" android:textSize="18sp" android:textStyle="bold" android:textColor="#333" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="25dp" android:layout_marginTop="8dp">
+                <SeekBar android:id="@+id/seekCoding" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="100" android:scaleY="1.2"/>
+                <TextView android:id="@+id/tvCodingValue" android:layout_width="45dp" android:layout_height="wrap_content" android:text="0" android:gravity="end" android:textSize="18sp" android:textStyle="bold" android:textColor="#1565C0" />
+            </LinearLayout>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Communication" android:textSize="18sp" android:textStyle="bold" android:textColor="#333" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="25dp" android:layout_marginTop="8dp">
+                <SeekBar android:id="@+id/seekCommunication" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="100" android:scaleY="1.2"/>
+                <TextView android:id="@+id/tvCommunicationValue" android:layout_width="45dp" android:layout_height="wrap_content" android:text="0" android:gravity="end" android:textSize="18sp" android:textStyle="bold" android:textColor="#1565C0" />
+            </LinearLayout>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Problem Solving" android:textSize="18sp" android:textStyle="bold" android:textColor="#333" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="25dp" android:layout_marginTop="8dp">
+                <SeekBar android:id="@+id/seekProblem" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="100" android:scaleY="1.2"/>
+                <TextView android:id="@+id/tvProblemValue" android:layout_width="45dp" android:layout_height="wrap_content" android:text="0" android:gravity="end" android:textSize="18sp" android:textStyle="bold" android:textColor="#1565C0" />
+            </LinearLayout>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Design" android:textSize="18sp" android:textStyle="bold" android:textColor="#333" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="25dp" android:layout_marginTop="8dp">
+                <SeekBar android:id="@+id/seekDesign" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="100" android:scaleY="1.2"/>
+                <TextView android:id="@+id/tvDesignValue" android:layout_width="45dp" android:layout_height="wrap_content" android:text="0" android:gravity="end" android:textSize="18sp" android:textStyle="bold" android:textColor="#1565C0" />
+            </LinearLayout>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Analytical Thinking" android:textSize="18sp" android:textStyle="bold" android:textColor="#333" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="25dp" android:layout_marginTop="8dp">
+                <SeekBar android:id="@+id/seekAnalytical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="100" android:scaleY="1.2"/>
+                <TextView android:id="@+id/tvAnalyticalValue" android:layout_width="45dp" android:layout_height="wrap_content" android:text="0" android:gravity="end" android:textSize="18sp" android:textStyle="bold" android:textColor="#1565C0" />
+            </LinearLayout>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Creativity" android:textSize="18sp" android:textStyle="bold" android:textColor="#333" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="25dp" android:layout_marginTop="8dp">
+                <SeekBar android:id="@+id/seekCreativity" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="100" android:scaleY="1.2"/>
+                <TextView android:id="@+id/tvCreativityValue" android:layout_width="45dp" android:layout_height="wrap_content" android:text="0" android:gravity="end" android:textSize="18sp" android:textStyle="bold" android:textColor="#1565C0" />
+            </LinearLayout>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Leadership" android:textSize="18sp" android:textStyle="bold" android:textColor="#333" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="40dp" android:layout_marginTop="8dp">
+                <SeekBar android:id="@+id/seekLeadership" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="100" android:scaleY="1.2"/>
+                <TextView android:id="@+id/tvLeadershipValue" android:layout_width="45dp" android:layout_height="wrap_content" android:text="0" android:gravity="end" android:textSize="18sp" android:textStyle="bold" android:textColor="#1565C0" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnNext"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:background="@drawable/btn_login"
+                app:backgroundTint="@null"
+                android:text="Next"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="50dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
